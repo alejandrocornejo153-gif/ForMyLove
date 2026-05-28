@@ -6,5 +6,36 @@
     margin: 30px auto;
     text-align: center;
     font-family: Verdana;
-    
+}
+.galeria {
+    display: grid;
+    /* Esto crea columnas automáticas. Ajusta el '120px' si quieres las fotos más grandes o chicas */
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); 
+    gap: 12px;            /* El espacio de separación entre cada foto */
+    margin: 20px 0;       /* Separación arriba y abajo de la galería */
+    padding: 10px;
+}
+
+/* Estilo para cada imagen dentro de la galería */
+.galeria img {
+    width: 100%;          /* Obliga a la imagen a ocupar todo su cuadrito */
+    height: 120px;        /* Altura fija para que todas las fotos midan lo mismo */
+    object-fit: cover;    /* Truco extra: recorta la foto elegantemente para que no se estire feo */
+    border-radius: 8px;   /* Bordes redondeados para que se vea más tierno y suave */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Una sombra sutil para darles relieve */
+    transition: transform 0.2s; /* Para un efecto visual cuando pases el mouse */
+}
+
+/* Efecto opcional: cuando pasas el mouse por encima de una foto */
+.galeria img:hover {
+    transform: scale(1.05); /* Se agranda un poquito flotando */
+}
+.firma-autor {
+    text-align: center;
+    font-size: 11px;
+    font-family: sans-serif;
+    color: #d41818;          /* Un gris clarito para que sea discreto */
+    margin-top: 25px;     /* Separación respecto a los botones */
+    padding-top: 10px;
+    border-top: 1px dashed #eee; /* Una línea punteada muy fina arriba */
 }
